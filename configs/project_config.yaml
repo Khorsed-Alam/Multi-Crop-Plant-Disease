@@ -1,0 +1,37 @@
+project:
+  name: "Multi-Crop Plant Disease Classification Using Optimized Random Forest"
+  random_seed: 42
+  primary_model: "RandomForestClassifier"
+
+dataset:
+  name: "Bangladesh Multi-Crop Plant Disease Classification Dataset"
+  huggingface_id: "Saon110/bd-crop-vegetable-plant-disease-dataset"
+  splits:
+    - "train"
+    - "valid"
+    - "test"
+  reported_stats:
+    total_images: 123588
+    num_classes: 94
+    train_images: 86467
+    valid_images: 24698
+    test_images: 12423
+    verified: false
+
+paths:
+  dataset_dir: "dataset"
+  features_dir: "features"
+  models_dir: "models"
+  results_dir: "results"
+  experiments_dir: "experiments"
+  logs_dir: "experiments/logs"
+  reports_dir: "results/reports"
+
+resources:
+  # Justified by Phase 01.2/01.6 hardware inspection:
+  # 16 logical CPU cores, ~15.11 GB total RAM (~3.78 GB free at inspection), no NVIDIA GPU.
+  use_gpu: false
+  n_jobs: 4
+  batch_size: 256
+  feature_dtype: "float32"
+  enable_feature_caching: true

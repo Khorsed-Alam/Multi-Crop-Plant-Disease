@@ -1,0 +1,36 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Jupyter temporary files
+.ipynb_checkpoints/
+
+# Environment variables and local secrets
+.env
+.env.*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large datasets and cached feature matrices
+dataset/
+features/extracted/
+features/selected/
+
+# Large trained model binaries
+models/**/*.joblib
+models/**/*.pkl
+
+# Runtime logs and checkpoints
+experiments/logs/
+experiments/checkpoints/
+*.log
+*.tmp
