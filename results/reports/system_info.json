@@ -1,0 +1,44 @@
+{
+  "timestamp_utc": "2026-11-30T20:09:39.419762+00:00",
+  "os": {
+    "system": "Windows",
+    "release": "11",
+    "version": "10.0.26300",
+    "machine": "AMD64",
+    "architecture": "64bit"
+  },
+  "cpu": {
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cores": 16,
+    "physical_cores": 8
+  },
+  "ram": {
+    "total_gb": 15.11,
+    "available_gb": 3.7,
+    "used_gb": 11.42,
+    "percent_used": 75.5
+  },
+  "gpu": {
+    "available": false,
+    "devices": [],
+    "note": "No NVIDIA GPU / nvidia-smi not found"
+  },
+  "disk": {
+    "path": "F:\\Multi-Crop-Plant-Disease",
+    "total_gb": 195.31,
+    "used_gb": 25.18,
+    "free_gb": 170.13
+  },
+  "python": {
+    "version": "3.14.6",
+    "executable": "F:\\Multi-Crop-Plant-Disease\\.venv\\Scripts\\python.exe",
+    "virtual_env_active": true
+  },
+  "resource_config": {
+    "use_gpu": false,
+    "n_jobs": 4,
+    "batch_size": 256,
+    "feature_dtype": "float32",
+    "enable_feature_caching": true
+  }
+}

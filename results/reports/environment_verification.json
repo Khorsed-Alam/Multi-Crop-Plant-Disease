@@ -1,0 +1,138 @@
+{
+  "timestamp_utc": "2026-11-30T20:09:38.961599+00:00",
+  "python": {
+    "version": "3.14.6",
+    "full_version": "3.14.6 (tags/v3.14.6:c63aec6, Jun 10 2026, 10:26:10) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "F:\\Multi-Crop-Plant-Disease\\.venv\\Scripts\\python.exe",
+    "prefix": "F:\\Multi-Crop-Plant-Disease\\.venv",
+    "base_prefix": "C:\\Program Files\\Python314",
+    "virtual_env_active": true
+  },
+  "pip_check": {
+    "returncode": 0,
+    "output": "No broken requirements found.",
+    "healthy": true
+  },
+  "all_imports_ok": true,
+  "packages": [
+    {
+      "package": "numpy",
+      "import_name": "numpy",
+      "version": "2.5.5",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "pandas",
+      "import_name": "pandas",
+      "version": "3.0.5",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "opencv-python",
+      "import_name": "cv2",
+      "version": "5.1.0",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "Pillow",
+      "import_name": "PIL",
+      "version": "13.0.0",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "scikit-image",
+      "import_name": "skimage",
+      "version": "0.26.0",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "scikit-learn",
+      "import_name": "sklearn",
+      "version": "1.9.1",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "matplotlib",
+      "import_name": "matplotlib",
+      "version": "3.11.2",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "seaborn",
+      "import_name": "seaborn",
+      "version": "0.13.2",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "datasets",
+      "import_name": "datasets",
+      "version": "5.2.0",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "huggingface_hub",
+      "import_name": "huggingface_hub",
+      "version": "2.5.0",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "joblib",
+      "import_name": "joblib",
+      "version": "1.6.0",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "tqdm",
+      "import_name": "tqdm",
+      "version": "4.70.1",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "psutil",
+      "import_name": "psutil",
+      "version": "7.2.2",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "PyYAML",
+      "import_name": "yaml",
+      "version": "6.0.4",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "jupyter",
+      "import_name": "jupyter_core",
+      "version": "5.9.1",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "ipykernel",
+      "import_name": "ipykernel",
+      "version": "7.4.0",
+      "import_success": true,
+      "error": null
+    },
+    {
+      "package": "pytest",
+      "import_name": "pytest",
+      "version": "9.2.0",
+      "import_success": true,
+      "error": null
+    }
+  ]
+}
